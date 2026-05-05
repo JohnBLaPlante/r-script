@@ -3,8 +3,8 @@
   "locale": "en_US",
   "platform": "4.4.3",
   "metadata": {
-    "appmode": "quarto-static",
-    "primary_rmd": "clinical_trial_report.qmd",
+    "appmode": "shiny",
+    "primary_rmd": null,
     "primary_html": null,
     "content_category": null,
     "has_parameters": false
@@ -13,10 +13,6 @@
     "r": {
       "requires": "~=4.4.0"
     }
-  },
-  "quarto": {
-    "version": "1.8.25",
-    "engines": ["knitr"]
   },
   "packages": {
     "R6": {
@@ -2215,7 +2211,10 @@
       "checksum": "9e0dac68cad89737967a561061812505"
     },
     ".Rprofile": {
-      "checksum": "8db61877ac3b44d6ea8de0abc9a45be6"
+      "checksum": "e16b3bc608ccc157a444b869188e8364"
+    },
+    "app.R": {
+      "checksum": "9da15d7409ff11a45e968f596b9d17a4"
     },
     "clinical_trial_eda.ipynb": {
       "checksum": "164a25f0fa28a0cdd5576b0857828523"
@@ -2243,9 +2242,6 @@
     },
     "eda.py": {
       "checksum": "62f8e9ed2915491d837a67d33c904fcc"
-    },
-    "eda.R": {
-      "checksum": "9da15d7409ff11a45e968f596b9d17a4"
     },
     "main.py": {
       "checksum": "7f9f23f060bf66a515b9c098a302c427"
